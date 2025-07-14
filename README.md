@@ -1,78 +1,88 @@
-# Hi there, I'm Paulo César Moraes de Menezes 👋
+# Hi, I'm Paulo César 👋
 
-I'm a passionate **Data Scientist**, **Software Engineer**, and **Computer Science** student from Alfenas, Brazil. I specialize in turning large-scale data into actionable insights through machine learning, deep learning, and scalable data infrastructures. With hands-on experience in climate risk research, backend API development, and automation of ETL processes, I strive to create data-driven solutions that support smarter business decisions and foster sustainability.
+<p align="left">
+  I'm a <strong>Data Scientist</strong> and Computer Science student who builds intelligent systems from the ground up. My work centers on developing robust, end-to-end AI solutions, with a deep focus on <strong>Computer Vision</strong>, <strong>Generative AI</strong>, and <strong>scalable MLOps infrastructures</strong>.
+</p>
 
 ---
 
-## 🚀 About Me
+## 💡 What I Do
 
-- 🔭 **Currently:**  
-  - **Climate Risk Researcher** at IRB – designing and maintaining large-scale climate data infrastructures and developing advanced ML/DL methodologies for climate risk assessment.  
-  - **Software Engineering Intern** at Meerkat Coding – building robust APIs with Python (Flask, FastAPI), managing AWS environments, and automating workflows for high-availability applications.  
-  - **Data Science Technician** at Zetta – executing exploratory data analysis, data cleaning, and building predictive & deep learning models to support strategic decisions.
+- 🤖 **AI & Deep Learning:** I develop and deploy advanced deep learning models to solve complex challenges. My expertise includes **Computer Vision** for object detection (Ultralytics/YOLO, Roboflow) and engineering **intelligent agents** with Retrieval-Augmented Generation (**RAG**) pipelines.
 
-- 🎓 **Education:**  
-  Bachelor's in Computer Science at *Federal University of Alfenas* (Unifal) – continuously expanding my skills in data science, artificial intelligence, and software engineering.
+- ⚙️ **Backend & MLOps:** I architect and build the bridge between AI models and production-ready applications. This involves creating scalable backend APIs (**FastAPI, Flask, C#/.NET**) and managing cloud infrastructure (**AWS**) and containerization (**Docker**) to ensure high availability and performance.
 
-- 📚 **Passions:**  
-  I love unraveling the complexities behind large datasets, designing innovative research methodologies, and implementing end-to-end solutions that optimize performance and sustainability. My work is driven by the belief that data, when properly harnessed, can lead to transformative change in industries and communities alike.
+- 📊 **Data Engineering & Analytics:** I transform raw data into strategic assets. My work involves designing robust data pipelines, performing in-depth exploratory analysis, and creating actionable insights that drive business decisions.
+
+---
+
+## 🚀 Key Contributions & Expertise
+
+- **Computer Vision Systems:** Engineered high-performance computer vision models for real-time object detection and classification tasks.
+- **Generative AI Solutions:** Built and deployed RAG-based conversational AI agents to deliver accurate, context-aware information from custom knowledge bases.
+- **ML in Production:** Architected and deployed scalable backend APIs designed specifically to serve machine learning models in live environments.
+- **Technical Versatility:** Contributed to cross-language system migrations (Python to C#/.NET), demonstrating strong software engineering principles and technical adaptability.
 
 ---
 
 ## 🛠️ Tech Stack
 
-### Data Science & Machine Learning
-![Python](https://img.shields.io/badge/-Python-05122A?style=flat&logo=python)
-![Pandas](https://img.shields.io/badge/-Pandas-05122A?style=flat&logo=pandas&logoColor=blue)
-![NumPy](https://img.shields.io/badge/-NumPy-05122A?style=flat&logo=numpy&logoColor=blue)
-![Scikit-Learn](https://img.shields.io/badge/-Scikit%20Learn-05122A?style=flat&logo=scikitlearn&logoColor=Orange)
-![TensorFlow](https://img.shields.io/badge/-TensorFlow-05122A?style=flat&logo=tensorflow)
-![PyTorch](https://img.shields.io/badge/-PyTorch-05122A?style=flat&logo=pytorch)
-
-### Backend & API Development
-![Flask](https://img.shields.io/badge/-Flask-05122A?style=flat&logo=flask)
-![FastAPI](https://img.shields.io/badge/-FastAPI-05122A?style=flat&logo=fastapi)
-![JavaScript](https://img.shields.io/badge/-JavaScript-05122A?style=flat&logo=javascript)
-
-### Databases & Cloud
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-05122A?style=flat&logo=postgresql&logoColor=blue)
-![MySQL](https://img.shields.io/badge/-MySQL-05122A?style=flat&logo=mysql&logoColor=blue)
-![AWS](https://img.shields.io/badge/-AWS-05122A?style=flat&logo=amazon-aws)
-  
-### Automation & Integration
-![Zapier](https://img.shields.io/badge/-Zapier-05122A?style=flat)
-![n8n](https://img.shields.io/badge/-n8n-05122A?style=flat)
-  
-### Tools & Platforms
-![Git](https://img.shields.io/badge/-Git-05122A?style=flat&logo=git)
-![GitHub](https://img.shields.io/badge/-GitHub-05122A?style=flat&logo=github)
-![VS Code](https://img.shields.io/badge/-Visual%20Studio%20Code-05122A?style=flat&logo=visual-studio-code&logoColor=007ACC)
-![Jupyter Notebook](https://img.shields.io/badge/-Jupyter%20Notebook-05122A?style=flat&logo=jupyter)
-  
----
-
-## 📈 My Work & Contributions
-
-- **Climate Risk & Sustainability:**  
-  Designing data infrastructures and developing machine learning models to assess and mitigate climate risks.
-  
-- **API & Cloud Solutions:**  
-  Building and deploying robust APIs with Flask and FastAPI while managing AWS cloud environments to ensure scalability and performance.
-
-- **Data-Driven Decision Making:**  
-  Automating ETL pipelines and performing in-depth exploratory data analysis to derive insights that drive strategic decisions.
-
-- **Research & Innovation:**  
-  Published research on sustainable energy generation from chemical waste treatment – a project that integrated fuzzy logic, AI, and real-time data analytics to optimize industrial energy consumption.
+<table>
+  <tr>
+    <td align="center" width="180">
+      <strong>AI & Machine Learning</strong>
+    </td>
+    <td>
+      <img src="https://img.shields.io/badge/-Python-05122A?style=flat&logo=python" alt="Python">
+      <img src="https://img.shields.io/badge/-PyTorch-05122A?style=flat&logo=pytorch" alt="PyTorch">
+      <img src="https://img.shields.io/badge/-TensorFlow-05122A?style=flat&logo=tensorflow" alt="TensorFlow">
+      <img src="https://img.shields.io/badge/-Scikit Learn-05122A?style=flat&logo=scikitlearn" alt="Scikit-Learn">
+      <img src="https://img.shields.io/badge/-Hugging Face-05122A?style=flat&logo=huggingface" alt="Hugging Face">
+      <img src="https://img.shields.io/badge/-Ultralytics-05122A?style=flat" alt="Ultralytics">
+      <img src="https://img.shields.io/badge/-Roboflow-05122A?style=flat" alt="Roboflow">
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <strong>Backend & DevOps</strong>
+    </td>
+    <td>
+      <img src="https://img.shields.io/badge/-FastAPI-05122A?style=flat&logo=fastapi" alt="FastAPI">
+      <img src="https://img.shields.io/badge/-Flask-05122A?style=flat&logo=flask" alt="Flask">
+      <img src="https://img.shields.io/badge/-Docker-05122A?style=flat&logo=docker" alt="Docker">
+      <img src="https://img.shields.io/badge/-AWS-05122A?style=flat&logo=amazon-aws" alt="AWS">
+      <img src="https://img.shields.io/badge/-C%23-05122A?style=flat&logo=c-sharp" alt="C#">
+      <img src="https://img.shields.io/badge/-.NET-05122A?style=flat&logo=dotnet" alt=".NET">
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <strong>Databases & Tools</strong>
+    </td>
+    <td>
+      <img src="https://img.shields.io/badge/-PostgreSQL-05122A?style=flat&logo=postgresql" alt="PostgreSQL">
+      <img src="https://img.shields.io/badge/-MySQL-05122A?style=flat&logo=mysql" alt="MySQL">
+      <img src="https://img.shields.io/badge/-Git-05122A?style=flat&logo=git" alt="Git">
+      <img src="https://img.shields.io/badge/-Jupyter-05122A?style=flat&logo=jupyter" alt="Jupyter">
+      <img src="https://img.shields.io/badge/-n8n-05122A?style=flat" alt="n8n">
+    </td>
+  </tr>
+</table>
 
 ---
 
-## 📫 Let's Connect
+## 📫 Let's Connect!
 
-- **LinkedIn:** [Paulo César Moraes de Menezes](https://www.linkedin.com/in/paulo-césar-moraes-04181b247/)
-- **Email:** [cesarmoraesdemenezespaulo@gmail.com](mailto:cesarmoraesdemenezespaulo@gmail.com)
-- **Instagram:** [@pcmoraesmenezes](https://www.instagram.com/pcmoraesmenezes/)
+<p align="left">
+  <a href="https://www.linkedin.com/in/paulo-c%C3%A9sar-moraes-04181b247/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+  <a href="mailto:cesarmoraesdemenezespaulo@gmail.com" target="_blank">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
+  </a>
+</p>
 
 ---
-
-![Visitor Badge](https://api.visitorbadge.io/api/VisitorHit?user=pcmoraesmenezes&repo=README&countColor=%230051AB&style=flat&label=Visitors)
+<p align="center">
+  <img src="https://api.visitorbadge.io/api/VisitorHit?user=pcmoraesmenezes&repo=README&countColor=%230051AB&style=flat-square&label=PROFILE+VIEWS" alt="Profile Views">
+</p>
