@@ -1,10 +1,11 @@
-# Hi, I'm Paulo César 👋
+8# Hi, I'm Paulo César 👋
 
 <p align="left">
   I'm a <strong>Data Scientist</strong> and Computer Science student who builds intelligent systems from the ground up. My work centers on developing robust, end-to-end AI solutions, with a deep focus on <strong>Computer Vision</strong>, <strong>Generative AI</strong>, and <strong>scalable MLOps infrastructures</strong>.
 </p>
 
 ---
+
 
 ## 💡 What I Do
 
