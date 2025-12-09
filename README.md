@@ -1,78 +1,84 @@
-8# Hi, I'm Paulo César 👋
+# Hi, I'm Paulo César 👋
 
 <p align="left">
-  I'm a <strong>Data Scientist</strong> and Computer Science student who builds intelligent systems from the ground up. My work centers on developing robust, end-to-end AI solutions, with a deep focus on <strong>Computer Vision</strong>, <strong>Generative AI</strong>, and <strong>scalable MLOps infrastructures</strong>.
+  I am a <strong>Data Scientist & AI Architect</strong> focused on building the backbone of intelligent decision-making. My expertise bridges the gap between <strong>Advanced Data Engineering</strong>, <strong>Generative AI</strong>, and robust <strong>Backend Infrastructures</strong>. I don't just train models; I architect end-to-end ecosystems that transform raw data into scalable, production-ready business value.
 </p>
 
 ---
 
+## 💡 Core Competencies
 
-## 💡 What I Do
+### 🧬 Data Engineering & Analytics
+I design and maintain the pipelines that fuel intelligence. My focus is on reliability and data quality.
+- **Robust Pipelines:** ETL/ELT process design using **Apache Airflow** for high-volume data orchestration.
+- **Data Strategy:** Transforming raw datasets into actionable insights through rigorous exploratory analysis.
+- **Automation:** Orchestrating workflows to reduce latency and manual intervention (e.g., n8n).
 
-- 🤖 **AI & Deep Learning:** I develop and deploy advanced deep learning models to solve complex challenges. My expertise includes **Computer Vision** for object detection (Ultralytics/YOLO, Roboflow) and engineering **intelligent agents** with Retrieval-Augmented Generation (**RAG**) pipelines.
+### 🤖 Artificial Intelligence & Generative Models
+I develop systems that perceive, reason, and interact.
+- **Agentic AI:** Building autonomous multi-agent systems using **CrewAI**, **LangGraph**, and **LangChain**.
+- **RAG Agents:** Engineering Retrieval-Augmented Generation pipelines for context-aware conversational AI.
+- **Computer Vision:** Deep Learning implementation for object detection and classification (YOLO, Ultralytics).
+- **MLOps:** Managing the full lifecycle of models with **MLflow**, ensuring reproducibility and monitoring.
 
-- ⚙️ **Backend & MLOps:** I architect and build the bridge between AI models and production-ready applications. This involves creating scalable backend APIs (**FastAPI, Flask, C#/.NET**) and managing cloud infrastructure (**AWS**) and containerization (**Docker**) to ensure high availability and performance.
-
-- 📊 **Data Engineering & Analytics:** I transform raw data into strategic assets. My work involves designing robust data pipelines, performing in-depth exploratory analysis, and creating actionable insights that drive business decisions.
+### ⚙️ Backend Architecture & Cloud Infrastructure
+I build the "engine room" that makes AI accessible and scalable.
+- **High-Performance APIs:** Developing asynchronous microservices with **FastAPI** and **.NET/C#**.
+- **Cloud Native:** Leveraging **AWS** and **Docker** for containerized, resilient deployments.
+- **System Integration:** Migrating and bridging legacy systems with modern AI capabilities.
 
 ---
 
-## 🚀 Key Contributions & Expertise
-
-- **Computer Vision Systems:** Engineered high-performance computer vision models for real-time object detection and classification tasks.
-- **Generative AI Solutions:** Built and deployed RAG-based conversational AI agents to deliver accurate, context-aware information from custom knowledge bases.
-- **ML in Production:** Architected and deployed scalable backend APIs designed specifically to serve machine learning models in live environments.
-- **Technical Versatility:** Contributed to cross-language system migrations (Python to C#/.NET), demonstrating strong software engineering principles and technical adaptability.
-
----
-
-## 🛠️ Tech Stack
+## 🛠️ Technology Stack
 
 <table>
   <tr>
     <td align="center" width="180">
-      <strong>AI & Machine Learning</strong>
+      <strong>AI & Agents</strong>
     </td>
     <td>
-      <img src="https://img.shields.io/badge/-Python-05122A?style=flat&logo=python" alt="Python">
-      <img src="https://img.shields.io/badge/-PyTorch-05122A?style=flat&logo=pytorch" alt="PyTorch">
-      <img src="https://img.shields.io/badge/-TensorFlow-05122A?style=flat&logo=tensorflow" alt="TensorFlow">
-      <img src="https://img.shields.io/badge/-Scikit Learn-05122A?style=flat&logo=scikitlearn" alt="Scikit-Learn">
-      <img src="https://img.shields.io/badge/-Hugging Face-05122A?style=flat&logo=huggingface" alt="Hugging Face">
+      <img src="https://img.shields.io/badge/-Python-05122A?style=flat&logo=python&logoColor=white" alt="Python">
+      <img src="https://img.shields.io/badge/-LangChain-05122A?style=flat&logo=langchain&logoColor=white" alt="LangChain">
+      <img src="https://img.shields.io/badge/-LangGraph-05122A?style=flat" alt="LangGraph">
+      <img src="https://img.shields.io/badge/-CrewAI-05122A?style=flat" alt="CrewAI">
+      <img src="https://img.shields.io/badge/-PyTorch-05122A?style=flat&logo=pytorch&logoColor=white" alt="PyTorch">
+      <img src="https://img.shields.io/badge/-TensorFlow-05122A?style=flat&logo=tensorflow&logoColor=white" alt="TensorFlow">
+      <img src="https://img.shields.io/badge/-Hugging Face-05122A?style=flat&logo=huggingface&logoColor=white" alt="Hugging Face">
       <img src="https://img.shields.io/badge/-Ultralytics-05122A?style=flat" alt="Ultralytics">
-      <img src="https://img.shields.io/badge/-Roboflow-05122A?style=flat" alt="Roboflow">
     </td>
   </tr>
   <tr>
     <td align="center">
-      <strong>Backend & DevOps</strong>
+      <strong>Backend & Cloud</strong>
     </td>
     <td>
-      <img src="https://img.shields.io/badge/-FastAPI-05122A?style=flat&logo=fastapi" alt="FastAPI">
-      <img src="https://img.shields.io/badge/-Flask-05122A?style=flat&logo=flask" alt="Flask">
-      <img src="https://img.shields.io/badge/-Docker-05122A?style=flat&logo=docker" alt="Docker">
-      <img src="https://img.shields.io/badge/-AWS-05122A?style=flat&logo=amazon-aws" alt="AWS">
-      <img src="https://img.shields.io/badge/-C%23-05122A?style=flat&logo=c-sharp" alt="C#">
-      <img src="https://img.shields.io/badge/-.NET-05122A?style=flat&logo=dotnet" alt=".NET">
+      <img src="https://img.shields.io/badge/-FastAPI-05122A?style=flat&logo=fastapi&logoColor=white" alt="FastAPI">
+      <img src="https://img.shields.io/badge/-Flask-05122A?style=flat&logo=flask&logoColor=white" alt="Flask">
+      <img src="https://img.shields.io/badge/-C%23-05122A?style=flat&logo=c-sharp&logoColor=white" alt="C#">
+      <img src="https://img.shields.io/badge/-.NET-05122A?style=flat&logo=dotnet&logoColor=white" alt=".NET">
+      <img src="https://img.shields.io/badge/-Docker-05122A?style=flat&logo=docker&logoColor=white" alt="Docker">
+      <img src="https://img.shields.io/badge/-AWS-05122A?style=flat&logo=amazon-aws&logoColor=white" alt="AWS">
     </td>
   </tr>
   <tr>
     <td align="center">
-      <strong>Databases & Tools</strong>
+      <strong>Data Eng & MLOps</strong>
     </td>
     <td>
-      <img src="https://img.shields.io/badge/-PostgreSQL-05122A?style=flat&logo=postgresql" alt="PostgreSQL">
-      <img src="https://img.shields.io/badge/-MySQL-05122A?style=flat&logo=mysql" alt="MySQL">
-      <img src="https://img.shields.io/badge/-Git-05122A?style=flat&logo=git" alt="Git">
-      <img src="https://img.shields.io/badge/-Jupyter-05122A?style=flat&logo=jupyter" alt="Jupyter">
-      <img src="https://img.shields.io/badge/-n8n-05122A?style=flat" alt="n8n">
+      <img src="https://img.shields.io/badge/-Apache%20Airflow-05122A?style=flat&logo=apache-airflow&logoColor=white" alt="Apache Airflow">
+      <img src="https://img.shields.io/badge/-MLflow-05122A?style=flat&logo=mlflow&logoColor=white" alt="MLflow">
+      <img src="https://img.shields.io/badge/-PostgreSQL-05122A?style=flat&logo=postgresql&logoColor=white" alt="PostgreSQL">
+      <img src="https://img.shields.io/badge/-MySQL-05122A?style=flat&logo=mysql&logoColor=white" alt="MySQL">
+      <img src="https://img.shields.io/badge/-Git-05122A?style=flat&logo=git&logoColor=white" alt="Git">
+      <img src="https://img.shields.io/badge/-n8n-05122A?style=flat&logo=n8n&logoColor=white" alt="n8n">
+      <img src="https://img.shields.io/badge/-Jupyter-05122A?style=flat&logo=jupyter&logoColor=white" alt="Jupyter">
     </td>
   </tr>
 </table>
 
 ---
 
-## 📫 Let's Connect!
+## 📫 Let's Connect
 
 <p align="left">
   <a href="https://www.linkedin.com/in/paulo-c%C3%A9sar-moraes-04181b247/" target="_blank">
