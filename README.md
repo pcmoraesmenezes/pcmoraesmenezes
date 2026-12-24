@@ -34,10 +34,13 @@ I forecast how much power Brazil will use next week, and so far the error is 20%
 
 ### What I work with
 
-I write Python and SQL, and I train models with PyTorch, TensorFlow, scikit-learn, XGBoost, Hugging Face, YOLO and DINOv2.
-
-For agents and RAG, I use LangGraph and LangChain with Gemini or Claude, and pgvector for the search.
-
-To put all of that into production, I use Docker, FastAPI, ONNX, Airflow, Terraform and CI/CD, on AWS with SageMaker, on Google Cloud or on Azure. Once it's live, I keep an eye on it with MLflow, Prometheus and Grafana.
-
-The data comes from PostgreSQL, SQL Server, BigQuery, Snowflake or Databricks, with Spark and Delta Lake when it gets big. And when people need a screen, I build it with Streamlit, Metabase, React and TypeScript, or C# and .NET.
+<table>
+<tr><td><b>Training models</b></td><td>PyTorch, TensorFlow, scikit-learn, XGBoost, Hugging&nbsp;Face, YOLO, DINOv2</td></tr>
+<tr><td><b>Building agents</b></td><td>LangGraph, LangChain, RAG, pgvector, Gemini, Claude</td></tr>
+<tr><td><b>Going to production</b></td><td>Docker, FastAPI, ONNX, Airflow, Terraform, CI/CD</td></tr>
+<tr><td><b>Running in the cloud</b></td><td>AWS, SageMaker, Google&nbsp;Cloud, Azure</td></tr>
+<tr><td><b>Looking after them</b></td><td>MLflow, Prometheus, Grafana</td></tr>
+<tr><td><b>Handling data</b></td><td>PostgreSQL, SQL&nbsp;Server, BigQuery, Snowflake, Databricks, Spark, Delta&nbsp;Lake</td></tr>
+<tr><td><b>Showing results</b></td><td>Streamlit, Metabase, React</td></tr>
+<tr><td><b>Writing code</b></td><td>Python, SQL, TypeScript, C#, .NET</td></tr>
+</table>
