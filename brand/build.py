@@ -1,7 +1,7 @@
-"""Draws the header figures of the profile and of each repository, in a light and a dark version.
+"""Draws the profile header, the stack and the header of each repository, in a light and a dark version.
 
 Every header is a result of the project it opens: gray is what came before, amber is what the project achieved.
-Usage: python brand/build.py OUTPUT_DIR [name ...]   (needs Google Chrome and Pillow)
+Usage: python brand/build.py OUTPUT_DIR [name ... | stack]   (needs Google Chrome and Pillow)
 """
 import csv
 import json
@@ -183,82 +183,12 @@ def flora(c):
 
 def profile(c):
     name = "font-family:Archivo;font-weight:750;font-stretch:122%;font-size:49px;letter-spacing:-.8px"
-    role = "font-family:Archivo;font-weight:500;font-stretch:106%;font-size:20px"
+    role = "font-family:Archivo;font-weight:560;font-stretch:108%;font-size:22px"
     return "".join([
         f'<text x="-2" y="48" fill="{c["text"]}" style="{name}">Paulo César Moraes</text>',
-        f'<text x="0" y="86" fill="{c["muted"]}" style="{role}">I build machine learning systems and measure what they cost.</text>',
-        *encoding_cells(c, 0, 112, WIDTH, 98, 128, 14, 7),
-    ]), 214
-
-
-CARD_WIDTH, CARD_HEIGHT = 416, 214
-
-
-def card(c, title, lines, stack, picture):
-    out = [
-        f'<rect x="1" y="1" width="{CARD_WIDTH - 2}" height="{CARD_HEIGHT - 2}" rx="6" fill="none" stroke="{c["line"]}" stroke-width="1.5"/>',
-        f'<text x="22" y="36" fill="{c["text"]}" style="font-family:Archivo;font-weight:680;font-stretch:108%;font-size:18px">{escape(title)}</text>',
-    ]
-    out += [text(22, 58 + 18 * index, line, c["muted"], size=13.5) for index, line in enumerate(lines)]
-    out.append(picture)
-    out.append(f'<text x="22" y="{CARD_HEIGHT - 18}" fill="{c["muted"]}" class="n" style="font-weight:500;font-size:11.5px">{escape(stack)}</text>')
-    return "".join(out), CARD_HEIGHT
-
-
-def before_after(c, before, after, ratio, unit_note):
-    """Two bars: gray for what came before, amber for the result."""
-    y, full = 106, 236
-    return "".join([
-        rect(22, y, full, 12, c["base"]), text(22 + full + 12, y + 11, before, c["muted"], "n", 15),
-        rect(22, y + 22, max(full * ratio, 3), 24, c["accent"]),
-        text(22 + full * ratio + 12, y + 43, after, c["accent_text"], "n", 26),
-        text(CARD_WIDTH - 22, y + 41, unit_note, c["muted"], size=12.5, anchor="end"),
-    ])
-
-
-def card_lakehouse(c):
-    return card(c, "inmet-lakehouse", ["Ten years of Brazilian weather data, in a rigid", "warehouse and in a lakehouse"],
-                "Databricks · Delta · PostgreSQL · Snowflake", before_after(c, "60.6 s", "1.8 s", 1.8 / 60.6, "heaviest query"))
-
-
-def card_dinov2(c):
-    return card(c, "puma-dinov2-segmenter", ["Tissue and nuclei in melanoma slides, distilled", "to run without a GPU"],
-                "PyTorch · DINOv2 · FastAPI · Grafana", before_after(c, "5.27 s", "0.62 s", 0.62 / 5.27, "per image, on CPU"))
-
-
-def card_energy(c):
-    return card(c, "energy-demand-forecast", ["Next week's power load of Brazil, checked", "against the simplest rule there is"],
-                "Airflow · Prophet · MLflow · Streamlit", before_after(c, "2.80%", "2.24%", 2.24 / 2.80, "error"))
-
-
-def card_thanatos(c):
-    price, target, right = [100, 100, 82, 82, 90, 90, 64, 64, 70, 70, 46, 46, 14], 30, 250
-    step = right / (len(price) - 1)
-    d = f"M22,{166 - price[0] * .6:.1f}" + "".join(f" H{22 + i * step:.1f} V{166 - v * .6:.1f}" for i, v in enumerate(price[1:], 1))
-    picture = "".join([
-        f'<path d="{d}" fill="none" stroke="{c["base"]}" stroke-width="4" stroke-linejoin="round"/>',
-        f'<path d="M22,{166 - target * .6} H{right + 44}" stroke="{c["accent"]}" stroke-width="1.6" stroke-dasharray="2 6" stroke-linecap="round"/>',
-        f'<circle cx="{right + 22}" cy="{166 - price[-1] * .6}" r="7" fill="{c["accent"]}"/>',
-        text(right + 38, 166 - price[-1] * .6 + 5, "message sent", c["accent_text"], "t", 14),
-    ])
-    return card(c, "ThanatosAgent", ["A Telegram agent that watches prices and", "writes when one reaches your target"],
-                "LangGraph · pgvector · PostgreSQL", picture)
-
-
-def card_attention(c):
-    return card(c, "attention-from-scratch", ["Transformer attention without the ready-made", "layer, tested until it matches PyTorch"],
-                "PyTorch · pytest", "".join(encoding_cells(c, 22, 94, CARD_WIDTH - 44, 76, 64, 12, 8)))
-
-
-def card_flora(c):
-    with open(pathlib.Path(__file__).parent / "data" / "flora_evaluation.json") as file:
-        report = json.load(file)
-    squares = "".join(
-        rect(22 + (index % 14) * 18, 112 + (index // 14) * 20, 14, 14, c["accent"] if index < report["correct"] else c["base"])
-        for index in range(report["total"]))
-    return card(c, "Minas-Flora-Classifier", ["Trees of Minas Gerais recognized from a text", "description, with no training"],
-                "CLIP · FastAPI · PyTorch",
-                squares + text(CARD_WIDTH - 22, 142, f'{report["correct"]}/{report["total"]}', c["accent_text"], "n", 30, "end"))
+        f'<text x="0" y="88" fill="{c["accent_text"]}" style="{role}">Machine Learning Engineer, AI Engineer</text>',
+        *encoding_cells(c, 0, 112, WIDTH, 49, 128, 7, 14),
+    ]), 166
 
 
 FIGURES = {
@@ -270,20 +200,54 @@ FIGURES = {
     "ThanatosAgent": thanatos,
     "Minas-Flora-Classifier": flora,
     "profile": profile,
-    "card-inmet-lakehouse": card_lakehouse,
-    "card-puma-dinov2-segmenter": card_dinov2,
-    "card-energy-demand-forecast-pipeline": card_energy,
-    "card-ThanatosAgent": card_thanatos,
-    "card-attention-from-scratch": card_attention,
-    "card-Minas-Flora-Classifier": card_flora,
 }
 
 
-def render(name, theme, target):
-    body, height = FIGURES[name](THEMES[theme])
-    height, width = math.ceil(height), CARD_WIDTH if name.startswith("card-") else WIDTH
-    page = (f'<!doctype html><meta charset="utf-8"><link rel="stylesheet" href="{escape(FONTS)}"><style>{STYLE}</style>'
-            f'<svg width="{width}" height="{height}" xmlns="http://www.w3.org/2000/svg">{body}</svg>')
+# Shown name and, when there is one, the logo in icons/ (Simple Icons, CC0).
+STACK = {
+    "pytorch": ("PyTorch", "pytorch"), "tensorflow": ("TensorFlow", "tensorflow"), "scikit-learn": ("scikit-learn", "scikitlearn"),
+    "hugging-face": ("Hugging Face", "huggingface"), "yolo": ("YOLO", None), "dinov2": ("DINOv2", None),
+    "vit": ("ViT", None), "onnx": ("ONNX", "onnx"),
+    "langgraph": ("LangGraph", None), "langchain": ("LangChain", "langchain"), "rag": ("RAG", None), "pgvector": ("pgvector", "postgresql"),
+    "aws": ("AWS", "amazonwebservices"), "sagemaker": ("SageMaker", None), "docker": ("Docker", "docker"),
+    "airflow": ("Airflow", "apacheairflow"), "mlflow": ("MLflow", "mlflow"), "ci-cd": ("CI/CD", "githubactions"),
+    "prometheus": ("Prometheus", "prometheus"), "grafana": ("Grafana", "grafana"),
+    "postgresql": ("PostgreSQL", "postgresql"), "databricks": ("Databricks", "databricks"), "spark": ("Spark", "apachespark"),
+    "delta-lake": ("Delta Lake", None), "snowflake": ("Snowflake", "snowflake"), "bigquery": ("BigQuery", "googlebigquery"),
+    "metabase": ("Metabase", "metabase"), "streamlit": ("Streamlit", "streamlit"),
+    "python": ("Python", "python"), "sql": ("SQL", None), "csharp": ("C# / .NET", "dotnet"),
+    "fastapi": ("FastAPI", "fastapi"), "flask": ("Flask", "flask"),
+}
+CHIP_ROW = 40
+
+
+def render_stack(theme, folder):
+    """Draws every chip in one page and cuts each one out."""
+    c = THEMES[theme]
+    chips = []
+    for index, (name, logo) in enumerate(STACK.values()):
+        icon = ""
+        if logo:
+            path = pathlib.Path(__file__).parent / "icons" / f"{logo}.svg"
+            icon = path.read_text().replace("<svg ", f'<svg width="16" height="16" fill="{c["text"]}" ', 1)
+        chips.append(f'<div style="position:absolute;left:0;top:{index * CHIP_ROW}px;height:28px;display:flex;align-items:center;gap:8px;'
+                     f'padding:0 11px;border:1px solid {c["line"]};border-radius:6px;white-space:nowrap;color:{c["text"]};'
+                     f'font:540 14px Archivo;font-stretch:103%">{icon}{escape(name)}</div>')
+    sheet = folder / f"sheet-{theme}.png"
+    screenshot("".join(chips), 400, len(STACK) * CHIP_ROW, sheet)
+    with Image.open(sheet) as image:
+        for index, slug in enumerate(STACK):
+            row = image.crop((0, index * CHIP_ROW * 2, 800, (index + 1) * CHIP_ROW * 2))
+            chip = row.crop(row.getchannel("A").getbbox())
+            # The empty strip at the bottom separates the lines when the chips wrap.
+            spaced = Image.new("RGBA", (chip.width, chip.height + 12))
+            spaced.paste(chip)
+            spaced.save(folder / f"{slug}-{theme}.png", optimize=True)
+    sheet.unlink()
+
+
+def screenshot(body, width, height, target):
+    page = f'<!doctype html><meta charset="utf-8"><link rel="stylesheet" href="{escape(FONTS)}"><style>{STYLE}</style>{body}'
     with tempfile.TemporaryDirectory() as folder:
         source = pathlib.Path(folder, "page.html")
         source.write_text(page, encoding="utf-8")
@@ -297,10 +261,19 @@ def render(name, theme, target):
         image.crop((0, 0, width * 2, height * 2)).save(target, optimize=True)
 
 
+def render(name, theme, target):
+    body, height = FIGURES[name](THEMES[theme])
+    height = math.ceil(height)
+    screenshot(f'<svg width="{WIDTH}" height="{height}" xmlns="http://www.w3.org/2000/svg">{body}</svg>', WIDTH, height, target)
+
+
 if __name__ == "__main__":
     output = pathlib.Path(sys.argv[1]).resolve()
     output.mkdir(parents=True, exist_ok=True)
     for name in sys.argv[2:] or FIGURES:
         for theme in THEMES:
-            render(name, theme, output / f"{name}-{theme}.png")
+            if name == "stack":
+                render_stack(theme, output)
+            else:
+                render(name, theme, output / f"{name}-{theme}.png")
             print(name, theme)
