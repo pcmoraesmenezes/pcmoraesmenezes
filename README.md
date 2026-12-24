@@ -1,56 +1,86 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/profile-dark.png"><img src="images/profile-light.png" alt="Paulo César Moraes, Machine Learning Engineer and AI Engineer" width="100%"></picture>
+<img src="images/banner.png" alt="Paulo César Moraes, Machine Learning Engineer. Computer vision, MLOps, LLM agents and data. The map shows 391 Brazilian weather stations, lit by the sunlight each one measured in 2024" width="100%">
 
-I take models from notebook to production: computer vision, MLOps and LLM agents. Based in Brazil (UTC-3), open to remote roles.
+<p align="center">
+<a href="https://linkedin.com/in/pcmoraesmenezes"><img src="images/button-linkedin.png" alt="LinkedIn" height="40"></a>
+<a href="mailto:cesarmoraesdemenezespaulo@gmail.com"><img src="images/button-email.png" alt="Email" height="40"></a>
+<a href="https://youtu.be/1rvBnQTgiLE"><img src="images/button-video.png" alt="Watch DINOv2 run on a CPU" height="40"></a>
+</p>
 
-**[LinkedIn](https://linkedin.com/in/pcmoraesmenezes)** · **[Email](mailto:cesarmoraesdemenezespaulo@gmail.com)** · **[Video: DINOv2 running on CPU](https://youtu.be/1rvBnQTgiLE)**
+I'm a **Machine Learning Engineer** in Brazil (UTC-3), open to remote roles. I take **computer vision** models and **LLM agents** from notebook to production, and I build what keeps them running: data pipelines, APIs, monitoring and the screens people use.
+
+## Projects
+
+<p align="center">
+<a href="https://github.com/pcmoraesmenezes/puma-dinov2-segmenter"><img src="images/project-dinov2.png" alt="puma-dinov2-segmenter: finds cells in cancer slides with DINOv2, from 5.27 s to 0.62 s on CPU. The picture is the mask returned by the model" width="49%"></a>
+<a href="https://github.com/pcmoraesmenezes/inmet-lakehouse"><img src="images/project-lakehouse.png" alt="inmet-lakehouse: ten years of Brazilian weather on Databricks. The heaviest query went from 60.6 s to 1.8 s" width="49%"></a>
+<a href="https://github.com/pcmoraesmenezes/ThanatosAgent"><img src="images/project-thanatos.png" alt="ThanatosAgent: an agent on Telegram that searches, compares and watches prices (illustration of a conversation)" width="49%"></a>
+<a href="https://github.com/pcmoraesmenezes/energy-demand-forecast-pipeline"><img src="images/project-energy.png" alt="energy-demand-forecast-pipeline: next week's power load of Brazil, 2.24% off on average over 52 weeks" width="49%"></a>
+</p>
 
 ## Stack
 
-**Machine learning**<br>
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/stack/pytorch-dark.png"><img src="images/stack/pytorch-light.png" alt="PyTorch" height="36"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/stack/tensorflow-dark.png"><img src="images/stack/tensorflow-light.png" alt="TensorFlow" height="36"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/stack/scikit-learn-dark.png"><img src="images/stack/scikit-learn-light.png" alt="scikit-learn" height="36"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/stack/hugging-face-dark.png"><img src="images/stack/hugging-face-light.png" alt="Hugging Face" height="36"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/stack/yolo-dark.png"><img src="images/stack/yolo-light.png" alt="YOLO" height="36"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/stack/dinov2-dark.png"><img src="images/stack/dinov2-light.png" alt="DINOv2" height="36"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/stack/vit-dark.png"><img src="images/stack/vit-light.png" alt="Vision Transformers (ViT)" height="36"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/stack/onnx-dark.png"><img src="images/stack/onnx-light.png" alt="ONNX" height="36"></picture>
+**Machine learning and computer vision**
 
-**LLMs and agents**<br>
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/stack/langgraph-dark.png"><img src="images/stack/langgraph-light.png" alt="LangGraph" height="36"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/stack/langchain-dark.png"><img src="images/stack/langchain-light.png" alt="LangChain" height="36"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/stack/rag-dark.png"><img src="images/stack/rag-light.png" alt="RAG" height="36"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/stack/pgvector-dark.png"><img src="images/stack/pgvector-light.png" alt="pgvector" height="36"></picture>
+<img src="images/stack/pytorch.png" alt="PyTorch" width="70">
+<img src="images/stack/tensorflow.png" alt="TensorFlow" width="70">
+<img src="images/stack/scikit-learn.png" alt="scikit-learn" width="70">
+<img src="images/stack/xgboost.png" alt="XGBoost" width="70">
+<img src="images/stack/hugging-face.png" alt="Hugging Face" width="70">
+<img src="images/stack/yolo.png" alt="YOLO" width="70">
+<img src="images/stack/dinov2.png" alt="DINOv2, Vision Transformers" width="70">
+<img src="images/stack/clip.png" alt="CLIP" width="70">
+<img src="images/stack/opencv.png" alt="OpenCV" width="70">
+<img src="images/stack/onnx.png" alt="ONNX" width="70">
+<img src="images/stack/shap.png" alt="SHAP" width="70">
 
-**MLOps and cloud**<br>
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/stack/aws-dark.png"><img src="images/stack/aws-light.png" alt="AWS" height="36"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/stack/sagemaker-dark.png"><img src="images/stack/sagemaker-light.png" alt="SageMaker" height="36"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/stack/docker-dark.png"><img src="images/stack/docker-light.png" alt="Docker" height="36"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/stack/airflow-dark.png"><img src="images/stack/airflow-light.png" alt="Airflow" height="36"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/stack/mlflow-dark.png"><img src="images/stack/mlflow-light.png" alt="MLflow" height="36"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/stack/ci-cd-dark.png"><img src="images/stack/ci-cd-light.png" alt="CI/CD with GitHub Actions" height="36"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/stack/prometheus-dark.png"><img src="images/stack/prometheus-light.png" alt="Prometheus" height="36"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/stack/grafana-dark.png"><img src="images/stack/grafana-light.png" alt="Grafana" height="36"></picture>
+**LLMs and agents**
 
-**Data**<br>
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/stack/postgresql-dark.png"><img src="images/stack/postgresql-light.png" alt="PostgreSQL" height="36"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/stack/databricks-dark.png"><img src="images/stack/databricks-light.png" alt="Databricks" height="36"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/stack/spark-dark.png"><img src="images/stack/spark-light.png" alt="Spark" height="36"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/stack/delta-lake-dark.png"><img src="images/stack/delta-lake-light.png" alt="Delta Lake" height="36"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/stack/snowflake-dark.png"><img src="images/stack/snowflake-light.png" alt="Snowflake" height="36"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/stack/bigquery-dark.png"><img src="images/stack/bigquery-light.png" alt="BigQuery" height="36"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/stack/metabase-dark.png"><img src="images/stack/metabase-light.png" alt="Metabase" height="36"></picture>
+<img src="images/stack/langgraph.png" alt="LangGraph" width="70">
+<img src="images/stack/langchain.png" alt="LangChain" width="70">
+<img src="images/stack/gemini.png" alt="Gemini" width="70">
+<img src="images/stack/claude.png" alt="Claude" width="70">
+<img src="images/stack/rag.png" alt="RAG" width="70">
+<img src="images/stack/pgvector.png" alt="pgvector" width="70">
+<img src="images/stack/whisper.png" alt="Whisper" width="70">
 
-**Code**<br>
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/stack/python-dark.png"><img src="images/stack/python-light.png" alt="Python" height="36"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/stack/sql-dark.png"><img src="images/stack/sql-light.png" alt="SQL" height="36"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/stack/csharp-dark.png"><img src="images/stack/csharp-light.png" alt="C# / .NET" height="36"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/stack/fastapi-dark.png"><img src="images/stack/fastapi-light.png" alt="FastAPI" height="36"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/stack/flask-dark.png"><img src="images/stack/flask-light.png" alt="Flask" height="36"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/stack/streamlit-dark.png"><img src="images/stack/streamlit-light.png" alt="Streamlit" height="36"></picture>
+**MLOps and cloud**
 
-## Results you can check
+<img src="images/stack/aws.png" alt="AWS" width="70">
+<img src="images/stack/sagemaker.png" alt="SageMaker" width="70">
+<img src="images/stack/google-cloud.png" alt="Google Cloud" width="70">
+<img src="images/stack/azure.png" alt="Azure" width="70">
+<img src="images/stack/docker.png" alt="Docker" width="70">
+<img src="images/stack/terraform.png" alt="Terraform" width="70">
+<img src="images/stack/airflow.png" alt="Airflow" width="70">
+<img src="images/stack/mlflow.png" alt="MLflow" width="70">
+<img src="images/stack/ci-cd.png" alt="CI/CD" width="70">
+<img src="images/stack/prometheus.png" alt="Prometheus" width="70">
+<img src="images/stack/grafana.png" alt="Grafana" width="70">
 
-- **5.27 s to 0.62 s** to segment a pathology image without a GPU, by distilling DINOv2. [puma-dinov2-segmenter](https://github.com/pcmoraesmenezes/puma-dinov2-segmenter)
-- **60.6 s to 1.8 s** on the heaviest query over 39.7 million weather readings, from PostgreSQL to a lakehouse. [inmet-lakehouse](https://github.com/pcmoraesmenezes/inmet-lakehouse)
-- **An agent that watches prices** and writes on Telegram when one reaches your target. [ThanatosAgent](https://github.com/pcmoraesmenezes/ThanatosAgent)
+**Data**
+
+<img src="images/stack/postgresql.png" alt="PostgreSQL" width="70">
+<img src="images/stack/sql-server.png" alt="SQL Server" width="70">
+<img src="images/stack/bigquery.png" alt="BigQuery" width="70">
+<img src="images/stack/databricks.png" alt="Databricks" width="70">
+<img src="images/stack/spark.png" alt="Spark" width="70">
+<img src="images/stack/delta-lake.png" alt="Delta Lake" width="70">
+<img src="images/stack/snowflake.png" alt="Snowflake" width="70">
+<img src="images/stack/duckdb.png" alt="DuckDB" width="70">
+<img src="images/stack/pandas.png" alt="pandas" width="70">
+<img src="images/stack/xarray.png" alt="xarray" width="70">
+<img src="images/stack/metabase.png" alt="Metabase" width="70">
+
+**Languages, APIs and web**
+
+<img src="images/stack/python.png" alt="Python" width="70">
+<img src="images/stack/sql.png" alt="SQL" width="70">
+<img src="images/stack/typescript.png" alt="TypeScript" width="70">
+<img src="images/stack/csharp.png" alt="C#" width="70">
+<img src="images/stack/dotnet.png" alt=".NET" width="70">
+<img src="images/stack/fastapi.png" alt="FastAPI" width="70">
+<img src="images/stack/flask.png" alt="Flask" width="70">
+<img src="images/stack/react.png" alt="React" width="70">
+<img src="images/stack/svelte.png" alt="Svelte" width="70">
+<img src="images/stack/tailwind.png" alt="Tailwind" width="70">
+<img src="images/stack/streamlit.png" alt="Streamlit" width="70">

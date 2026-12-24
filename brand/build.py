@@ -1,7 +1,7 @@
-"""Draws the profile header, the stack and the header of each repository, in a light and a dark version.
+"""Draws the header of each repository, in a light and a dark version. profile.py draws the profile.
 
 Every header is a result of the project it opens: gray is what came before, amber is what the project achieved.
-Usage: python brand/build.py OUTPUT_DIR [name ... | stack]   (needs Google Chrome and Pillow)
+Usage: python brand/build.py OUTPUT_DIR [name ...]   (needs Google Chrome and Pillow)
 """
 import csv
 import json
@@ -181,16 +181,6 @@ def flora(c):
     return "".join(out), 162
 
 
-def profile(c):
-    name = "font-family:Archivo;font-weight:750;font-stretch:122%;font-size:49px;letter-spacing:-.8px"
-    role = "font-family:Archivo;font-weight:560;font-stretch:108%;font-size:22px"
-    return "".join([
-        f'<text x="-2" y="48" fill="{c["text"]}" style="{name}">Paulo César Moraes</text>',
-        f'<text x="0" y="88" fill="{c["accent_text"]}" style="{role}">Machine Learning Engineer, AI Engineer</text>',
-        *encoding_cells(c, 0, 112, WIDTH, 49, 128, 7, 14),
-    ]), 166
-
-
 FIGURES = {
     "inmet-lakehouse": lakehouse,
     "puma-dinov2-segmenter": dinov2,
@@ -199,51 +189,7 @@ FIGURES = {
     "energy-demand-forecast-pipeline": energy,
     "ThanatosAgent": thanatos,
     "Minas-Flora-Classifier": flora,
-    "profile": profile,
 }
-
-
-# Shown name and, when there is one, the logo in icons/ (Simple Icons, CC0).
-STACK = {
-    "pytorch": ("PyTorch", "pytorch"), "tensorflow": ("TensorFlow", "tensorflow"), "scikit-learn": ("scikit-learn", "scikitlearn"),
-    "hugging-face": ("Hugging Face", "huggingface"), "yolo": ("YOLO", None), "dinov2": ("DINOv2", None),
-    "vit": ("ViT", None), "onnx": ("ONNX", "onnx"),
-    "langgraph": ("LangGraph", None), "langchain": ("LangChain", "langchain"), "rag": ("RAG", None), "pgvector": ("pgvector", "postgresql"),
-    "aws": ("AWS", "amazonwebservices"), "sagemaker": ("SageMaker", None), "docker": ("Docker", "docker"),
-    "airflow": ("Airflow", "apacheairflow"), "mlflow": ("MLflow", "mlflow"), "ci-cd": ("CI/CD", "githubactions"),
-    "prometheus": ("Prometheus", "prometheus"), "grafana": ("Grafana", "grafana"),
-    "postgresql": ("PostgreSQL", "postgresql"), "databricks": ("Databricks", "databricks"), "spark": ("Spark", "apachespark"),
-    "delta-lake": ("Delta Lake", None), "snowflake": ("Snowflake", "snowflake"), "bigquery": ("BigQuery", "googlebigquery"),
-    "metabase": ("Metabase", "metabase"), "streamlit": ("Streamlit", "streamlit"),
-    "python": ("Python", "python"), "sql": ("SQL", None), "csharp": ("C# / .NET", "dotnet"),
-    "fastapi": ("FastAPI", "fastapi"), "flask": ("Flask", "flask"),
-}
-CHIP_ROW = 40
-
-
-def render_stack(theme, folder):
-    """Draws every chip in one page and cuts each one out."""
-    c = THEMES[theme]
-    chips = []
-    for index, (name, logo) in enumerate(STACK.values()):
-        icon = ""
-        if logo:
-            path = pathlib.Path(__file__).parent / "icons" / f"{logo}.svg"
-            icon = path.read_text().replace("<svg ", f'<svg width="16" height="16" fill="{c["text"]}" ', 1)
-        chips.append(f'<div style="position:absolute;left:0;top:{index * CHIP_ROW}px;height:28px;display:flex;align-items:center;gap:8px;'
-                     f'padding:0 11px;border:1px solid {c["line"]};border-radius:6px;white-space:nowrap;color:{c["text"]};'
-                     f'font:540 14px Archivo;font-stretch:103%">{icon}{escape(name)}</div>')
-    sheet = folder / f"sheet-{theme}.png"
-    screenshot("".join(chips), 400, len(STACK) * CHIP_ROW, sheet)
-    with Image.open(sheet) as image:
-        for index, slug in enumerate(STACK):
-            row = image.crop((0, index * CHIP_ROW * 2, 800, (index + 1) * CHIP_ROW * 2))
-            chip = row.crop(row.getchannel("A").getbbox())
-            # The empty strip at the bottom separates the lines when the chips wrap.
-            spaced = Image.new("RGBA", (chip.width, chip.height + 12))
-            spaced.paste(chip)
-            spaced.save(folder / f"{slug}-{theme}.png", optimize=True)
-    sheet.unlink()
 
 
 def screenshot(body, width, height, target):
@@ -272,8 +218,5 @@ if __name__ == "__main__":
     output.mkdir(parents=True, exist_ok=True)
     for name in sys.argv[2:] or FIGURES:
         for theme in THEMES:
-            if name == "stack":
-                render_stack(theme, output)
-            else:
-                render(name, theme, output / f"{name}-{theme}.png")
+            render(name, theme, output / f"{name}-{theme}.png")
             print(name, theme)
