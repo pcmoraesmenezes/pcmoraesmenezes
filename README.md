@@ -1,34 +1,25 @@
-# Paulo César Moraes
+### I'm Paulo, a machine learning engineer.
 
-**Machine Learning Engineer** in Brazil (UTC-3), open to remote roles.<br>
-[LinkedIn](https://linkedin.com/in/pcmoraesmenezes) · [Email](mailto:cesarmoraesdemenezespaulo@gmail.com)
+I put models into production and look after them once they're live. Most of them are computer vision models or LLM agents.
 
-I take machine learning models from notebook to production and keep them reliable once they are live. I work mostly with computer vision, MLOps and LLM agents.
+I'm in Brazil and open to remote roles, so feel free to reach me on [LinkedIn](https://linkedin.com/in/pcmoraesmenezes) or by [email](mailto:cesarmoraesdemenezespaulo@gmail.com).
 
-What interests me is what happens after training: retraining without breaking what works, testing a new model on live traffic before it replaces the old one, and making it fit the hardware that is really available.
+### A few things I've built
 
-### Selected work
+I got [DINOv2 running on a server without a GPU](https://github.com/pcmoraesmenezes/puma-dinov2-segmenter). It took more than 5 seconds per image, so I tested seven ways to make it lighter and got it down to 0.6, at the cost of some accuracy.
 
-**[A vision model on a server without a GPU](https://github.com/pcmoraesmenezes/puma-dinov2-segmenter)**<br>
-DINOv2 finds cells in cancer slides, but took over five seconds per image on CPU. I tested seven ways of making it lighter, measured what each one costs in accuracy, and put the winner behind an API that answers in 0.62 s. [Watch it run](https://youtu.be/1rvBnQTgiLE).
+I loaded [ten years of Brazilian weather](https://github.com/pcmoraesmenezes/inmet-lakehouse) into both PostgreSQL and Databricks, because I wanted to know when a lakehouse is really worth it.
 
-**[Is a lakehouse worth it?](https://github.com/pcmoraesmenezes/inmet-lakehouse)**<br>
-Ten years of weather data from all of Brazil, loaded into PostgreSQL and into Databricks to compare what each one costs to run and to change. PostgreSQL wins the small lookups. On the heaviest query, one minute became two seconds.
+I made [an agent on Telegram that watches prices](https://github.com/pcmoraesmenezes/ThanatosAgent). You tell it how much you want to pay, and it writes back when the price gets there.
 
-**[An agent that watches prices](https://github.com/pcmoraesmenezes/ThanatosAgent)**<br>
-You ask on Telegram. It searches the stores, remembers what it saw and writes back when the price reaches your target. Built with LangGraph, with full-text and vector search in a single PostgreSQL query.
+I forecast [how much power Brazil will use next week](https://github.com/pcmoraesmenezes/energy-demand-forecast-pipeline), and so far the error is 20% smaller than if I just repeated last week.
 
-**[Next week's power demand in Brazil](https://github.com/pcmoraesmenezes/energy-demand-forecast-pipeline)**<br>
-A forecast is only useful if it beats repeating last week. This one does, by a fifth. Airflow brings in the new data every week and MLflow keeps the record of every training run.
+### What I work with
 
-### Stack
+I write Python and SQL, and I train models with PyTorch, TensorFlow, scikit-learn, XGBoost, Hugging Face, YOLO and DINOv2.
 
-**Machine learning:** PyTorch, TensorFlow, scikit-learn, XGBoost, Hugging Face, YOLO, DINOv2, ONNX
+For agents and RAG, I use LangGraph and LangChain with Gemini or Claude, and pgvector for the search.
 
-**LLMs and agents:** LangGraph, LangChain, RAG, pgvector, Gemini, Claude
+To put all of that into production, I use Docker, FastAPI, ONNX, Airflow, Terraform and CI/CD, on AWS with SageMaker, on Google Cloud or on Azure. Once it's live, I keep an eye on it with MLflow, Prometheus and Grafana.
 
-**MLOps and cloud:** AWS, SageMaker, Google Cloud, Azure, Docker, Terraform, Airflow, MLflow, CI/CD, Prometheus, Grafana
-
-**Data:** PostgreSQL, SQL Server, BigQuery, Databricks, Spark, Delta Lake, Snowflake, Metabase, Streamlit
-
-**Languages and APIs:** Python, SQL, TypeScript, C# and .NET, FastAPI, React
+The data comes from PostgreSQL, SQL Server, BigQuery, Snowflake or Databricks, with Spark and Delta Lake when it gets big. And when people need a screen, I build it with Streamlit, Metabase, React and TypeScript, or C# and .NET.
