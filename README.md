@@ -21,6 +21,7 @@ I'm a **Machine Learning Engineer** in Brazil (UTC-3), open to remote roles. I t
 
 **Machine learning and computer vision**
 
+<p>
 <img src="images/stack/pytorch.png" alt="PyTorch" width="70">
 <img src="images/stack/tensorflow.png" alt="TensorFlow" width="70">
 <img src="images/stack/scikit-learn.png" alt="scikit-learn" width="70">
@@ -32,9 +33,11 @@ I'm a **Machine Learning Engineer** in Brazil (UTC-3), open to remote roles. I t
 <img src="images/stack/opencv.png" alt="OpenCV" width="70">
 <img src="images/stack/onnx.png" alt="ONNX" width="70">
 <img src="images/stack/shap.png" alt="SHAP" width="70">
+</p>
 
 **LLMs and agents**
 
+<p>
 <img src="images/stack/langgraph.png" alt="LangGraph" width="70">
 <img src="images/stack/langchain.png" alt="LangChain" width="70">
 <img src="images/stack/gemini.png" alt="Gemini" width="70">
@@ -42,9 +45,11 @@ I'm a **Machine Learning Engineer** in Brazil (UTC-3), open to remote roles. I t
 <img src="images/stack/rag.png" alt="RAG" width="70">
 <img src="images/stack/pgvector.png" alt="pgvector" width="70">
 <img src="images/stack/whisper.png" alt="Whisper" width="70">
+</p>
 
 **MLOps and cloud**
 
+<p>
 <img src="images/stack/aws.png" alt="AWS" width="70">
 <img src="images/stack/sagemaker.png" alt="SageMaker" width="70">
 <img src="images/stack/google-cloud.png" alt="Google Cloud" width="70">
@@ -56,9 +61,11 @@ I'm a **Machine Learning Engineer** in Brazil (UTC-3), open to remote roles. I t
 <img src="images/stack/ci-cd.png" alt="CI/CD" width="70">
 <img src="images/stack/prometheus.png" alt="Prometheus" width="70">
 <img src="images/stack/grafana.png" alt="Grafana" width="70">
+</p>
 
 **Data**
 
+<p>
 <img src="images/stack/postgresql.png" alt="PostgreSQL" width="70">
 <img src="images/stack/sql-server.png" alt="SQL Server" width="70">
 <img src="images/stack/bigquery.png" alt="BigQuery" width="70">
@@ -70,9 +77,11 @@ I'm a **Machine Learning Engineer** in Brazil (UTC-3), open to remote roles. I t
 <img src="images/stack/pandas.png" alt="pandas" width="70">
 <img src="images/stack/xarray.png" alt="xarray" width="70">
 <img src="images/stack/metabase.png" alt="Metabase" width="70">
+</p>
 
 **Languages, APIs and web**
 
+<p>
 <img src="images/stack/python.png" alt="Python" width="70">
 <img src="images/stack/sql.png" alt="SQL" width="70">
 <img src="images/stack/typescript.png" alt="TypeScript" width="70">
@@ -84,3 +93,4 @@ I'm a **Machine Learning Engineer** in Brazil (UTC-3), open to remote roles. I t
 <img src="images/stack/svelte.png" alt="Svelte" width="70">
 <img src="images/stack/tailwind.png" alt="Tailwind" width="70">
 <img src="images/stack/streamlit.png" alt="Streamlit" width="70">
+</p>
